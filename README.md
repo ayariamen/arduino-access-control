@@ -2,6 +2,24 @@
 
 An educational Arduino Uno access-control simulator built around a 4×4 keypad, a 16×2 parallel LCD, an active buzzer, and a tilt-switch tamper sensor.
 
+## Prototype gallery
+
+Photographs and frames from the physical Arduino demonstration.
+
+| Hardware and wiring | Masked PIN entry |
+| --- | --- |
+| ![Arduino prototype wiring](docs/gallery/01-hardware-wiring.png) | ![Masked PIN on LCD](docs/gallery/02-pin-entry.png) |
+| **HOT/COLD feedback** | **Security lockout** |
+| ![HOT and COLD counts](docs/gallery/03-hot-cold-feedback.png) | ![System locked countdown](docs/gallery/04-security-lockout.png) |
+| **Successful authentication** | **Tilt-switch sensor** |
+| ![Access granted on LCD](docs/gallery/05-access-granted.png) | ![Physical tilt-switch demonstration](docs/gallery/06-tilt-switch.png) |
+
+### Development setup
+
+<img src="docs/gallery/development-setup.jpg" alt="Arduino connected to the development laptop" width="640">
+
+[View the demonstration storyboard](docs/gallery/demo-review.jpg).
+
 ## Features
 
 - Four-digit PIN entry through the matrix keypad; entered digits are masked on the LCD.
@@ -92,6 +110,7 @@ Do not rely on this prototype to protect real property or sensitive assets.
 
 - `access_control.ino` — Arduino sketch.
 - `README.md` — project overview, wiring, setup, and limitations.
+- `docs/gallery/` — project photographs and demonstration frames.
 
 ## License
 
