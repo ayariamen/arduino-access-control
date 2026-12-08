@@ -4,9 +4,9 @@ An educational Arduino Uno access-control simulator built around a 4×4 keypad, 
 
 ## Video demonstration
 
-[![Arduino Access Control Simulator demo preview](docs/gallery/demo-review.jpg)](docs/demo/)
+[![Arduino Access Control Simulator demo preview](docs/gallery/demo-review.jpg)](docs/demo/demo.mp4)
 
-[Open the demo folder](docs/demo/) for the project video.
+[Watch the full 87-second demonstration (MP4)](docs/demo/demo.mp4).
 
 ## Prototype gallery
 
