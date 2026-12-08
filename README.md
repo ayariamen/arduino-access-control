@@ -2,6 +2,12 @@
 
 An educational Arduino Uno access-control simulator built around a 4×4 keypad, a 16×2 parallel LCD, an active buzzer, and a tilt-switch tamper sensor.
 
+## Video demonstration
+
+[![Arduino Access Control Simulator demo preview](docs/gallery/demo-review.jpg)](docs/demo/)
+
+[Open the demo folder](docs/demo/) for the project video.
+
 ## Prototype gallery
 
 Photographs and frames from the physical Arduino demonstration.
@@ -111,6 +117,7 @@ Do not rely on this prototype to protect real property or sensitive assets.
 - `access_control.ino` — Arduino sketch.
 - `README.md` — project overview, wiring, setup, and limitations.
 - `docs/gallery/` — project photographs and demonstration frames.
+- `docs/demo/` — demonstration video.
 
 ## License
 
